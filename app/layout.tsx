@@ -22,7 +22,7 @@ const inter = Inter({
 });
 
 export const metadata: Metadata = {
-  title: 'Mar Xyle Marisse Bacas - Valenton— Virtual Executive Assistant',
+  title: 'Xyle Marisse Bacas - Valenton— Virtual Executive Assistant',
   description:
     'Mar Xyle Marisse Bacas - Valenton — Virtual Executive Assistant providing administrative, operations, research and board-level support. Organized. Reliable. Proactive. Detail-Oriented.',
 };
