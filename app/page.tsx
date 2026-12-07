@@ -3,6 +3,28 @@ import Image from 'next/image';
 
 const resumeHref = '/Mar%20Xyle%20Marisse.pdf';
 
+const softwareTools = [
+  { name: 'Microsoft Office', src: '/logos/tools/microsoft-office.png' },
+  { name: 'Microsoft Teams', src: '/logos/tools/microsoft-teams.png' },
+  { name: 'Google Docs', src: '/logos/tools/google-docs.png' },
+  { name: 'Google Slides', src: '/logos/tools/google-slides.png' },
+  { name: 'Google Sheets', src: '/logos/tools/google-sheets.png' },
+  { name: 'Google Meet', src: '/logos/tools/google-meet.png' },
+  { name: 'Google Calendar', src: '/logos/tools/google-calendar.png' },
+  { name: 'Microsoft 365', src: '/logos/tools/microsoft-365.png' },
+  { name: 'Canva', src: '/logos/tools/canva.png' },
+  { name: 'Zoom', src: '/logos/tools/zoom.png' },
+  { name: 'Trello', src: '/logos/tools/trello.png' },
+  { name: 'Slack', src: '/logos/tools/slack.png' },
+];
+
+const aiTools = [
+  { name: 'ChatGPT', src: '/logos/tools/chatgpt.svg' },
+  { name: 'Microsoft Copilot', src: '/logos/tools/microsoft-copilot.svg' },
+  { name: 'Google Gemini', src: '/logos/tools/google-gemini.svg' },
+  { name: 'Claude', src: '/logos/tools/claude.svg' },
+];
+
 const services = [
   {
     num: '01',
@@ -384,12 +406,40 @@ export default function Home() {
 
           <div className="toolbelt reveal">
             <span className="toolbelt__label">Working toolkit</span>
-            <div className="toolbelt__tags">
-              <span>Software Tools</span>
-              <span>AI Tools</span>
-              <span>Logistics</span>
-              <span>Documentation</span>
-              <span>CRM Maintenance</span>
+            <div className="toolbelt__content">
+              <div className="toolbelt__group">
+                <h3 className="toolbelt__heading">Software tools</h3>
+                <ul className="toolbelt__logos" aria-label="Software tools">
+                  {softwareTools.map((tool) => (
+                    <li className="toolbelt__logo" key={tool.name}>
+                      <span className="toolbelt__mark">
+                        <Image src={tool.src} alt="" fill sizes="100px" unoptimized />
+                      </span>
+                      <span className="toolbelt__name">{tool.name}</span>
+                    </li>
+                  ))}
+                </ul>
+              </div>
+
+              <div className="toolbelt__group">
+                <h3 className="toolbelt__heading">AI tools</h3>
+                <ul className="toolbelt__logos" aria-label="AI tools">
+                  {aiTools.map((tool) => (
+                    <li className="toolbelt__logo" key={tool.name}>
+                      <span className="toolbelt__mark">
+                        <Image src={tool.src} alt="" fill sizes="100px" unoptimized />
+                      </span>
+                      <span className="toolbelt__name">{tool.name}</span>
+                    </li>
+                  ))}
+                </ul>
+              </div>
+
+              <div className="toolbelt__tags" aria-label="Additional skills">
+                <span>Logistics</span>
+                <span>Documentation</span>
+                <span>CRM Maintenance</span>
+              </div>
             </div>
           </div>
         </div>
